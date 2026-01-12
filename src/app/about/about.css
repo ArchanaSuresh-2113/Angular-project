@@ -1,0 +1,153 @@
+/* ===== ABOUT HERO ===== */
+.about-hero {
+  height: 45vh;
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0.6)
+    ),
+    url('https://images.unsplash.com/photo-1521334884684-d80222895322')
+      center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-hero-overlay {
+  text-align: center;
+  color: #fff;
+}
+
+.about-hero-overlay h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.about-hero-overlay p {
+  font-size: 16px;
+  color: #ddd;
+}
+
+/* ===== STORY ===== */
+.about-story {
+  padding: 80px 10%;
+}
+
+.story-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 50px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.story-text h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.story-text p {
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.story-image {
+  background: url('https://images.unsplash.com/photo-1489987707025-afc232f7ea0f')
+    center/cover no-repeat;
+  border-radius: 14px;
+  min-height: 300px;
+}
+
+/* ===== MISSION ===== */
+.mission {
+  background: #f8f8f8;
+  padding: 70px 10%;
+}
+
+.mission-grid {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.mission-card {
+  background: #fff;
+  padding: 35px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.07);
+}
+
+.mission-card h3 {
+  margin-bottom: 15px;
+}
+
+.mission-card p {
+  color: #666;
+}
+
+/* ===== VALUES ===== */
+.values {
+  padding: 80px 10%;
+  text-align: center;
+}
+
+.values h2 {
+  font-size: 32px;
+  margin-bottom: 50px;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.value-card {
+  padding: 35px;
+  border-radius: 14px;
+  background: #1c1c1c;
+  color: #fff;
+  transition: transform 0.3s ease;
+}
+
+.value-card:hover {
+  transform: translateY(-8px);
+  background: #e91e63;
+}
+
+/* ===== CTA ===== */
+.about-cta {
+  background: linear-gradient(90deg, #e91e63, #c2185b);
+  color: #fff;
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.about-cta h2 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.about-cta p {
+  margin-bottom: 25px;
+}
+
+.about-cta button {
+  background: #fff;
+  color: #e91e63;
+  border: none;
+  padding: 14px 36px;
+  font-size: 14px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.about-cta button:hover {
+  transform: scale(1.05);
+}

@@ -1,0 +1,83 @@
+/* ===== FOOTER ===== */
+.footer {
+  background: #1c1c1c;
+  color: #ddd;
+  padding-top: 60px;
+  margin-top: 80px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 25px 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+}
+
+/* Brand */
+.footer-section h2 {
+  font-size: 26px;
+  color: #fff;
+  margin-bottom: 15px;
+  letter-spacing: 2px;
+}
+
+.footer-section h2 span {
+  color: #e91e63;
+}
+
+.footer-section p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #bbb;
+}
+
+/* Headings */
+.footer-section h3 {
+  color: #fff;
+  margin-bottom: 15px;
+  font-size: 16px;
+  position: relative;
+}
+
+.footer-section h3::after {
+  content: "";
+  width: 35px;
+  height: 2px;
+  background: #e91e63;
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+}
+
+/* Lists */
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.footer-section ul li:hover {
+  color: #e91e63;
+}
+
+.footer-section ul li a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Bottom */
+.footer-bottom {
+  border-top: 1px solid #333;
+  text-align: center;
+  padding: 15px 10px;
+  font-size: 13px;
+  color: #aaa;
+}

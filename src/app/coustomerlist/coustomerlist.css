@@ -1,0 +1,17 @@
+table {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table-hover tbody tr:hover {
+  background-color: #f1f5f9;
+  cursor: pointer;
+}
+
+th {
+  white-space: nowrap;
+}
+
+td {
+  font-size: 14px;
+}

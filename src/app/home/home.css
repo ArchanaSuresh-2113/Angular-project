@@ -1,0 +1,120 @@
+/* ===== HERO ===== */
+.hero {
+  height: 100vh;
+  background: url('https://images.unsplash.com/photo-1483985988355-763728e1935b')
+    center/cover no-repeat;
+}
+
+.hero-overlay {
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-content {
+  text-align: center;
+  color: #fff;
+}
+
+.hero-content h1 {
+  font-size: 56px;
+  margin-bottom: 15px;
+}
+
+.hero-content h1 span {
+  color: #e91e63;
+}
+
+.hero-content p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: #ddd;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.primary-btn,
+.secondary-btn {
+  padding: 14px 36px;
+  border-radius: 30px;
+  border: none;
+  font-size: 14px;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.primary-btn {
+  background: #e91e63;
+  color: #fff;
+}
+
+.primary-btn:hover {
+  background: #c2185b;
+}
+
+.secondary-btn {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #fff;
+}
+
+/* ===== CATEGORIES ===== */
+.categories {
+  padding: 90px 10%;
+  text-align: center;
+}
+
+.categories h2 {
+  font-size: 32px;
+  margin-bottom: 50px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.category-card {
+  height: 320px;
+  border-radius: 15px;
+  display: flex;
+  align-items: flex-end;
+  padding: 25px;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+
+.category-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.category-text {
+  position: relative;
+  z-index: 1;
+}
+
+.women {
+  background: url('https://images.unsplash.com/photo-1520975916090-3105956dac38')
+    center/cover;
+}
+
+.men {
+  background: url('https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb')
+    center/cover;
+}
+
+.traditional {
+  background: url('https://images.unsplash.com/photo-1600180758895-4a39a54c9c61')
+    center/cover
+}
